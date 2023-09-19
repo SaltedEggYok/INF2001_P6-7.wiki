@@ -1,7 +1,10 @@
+# **Project Description:**
+
 Balancing an employee’s workload is always challenging and a sensitive topic in the workplace. With
 the ever desire to improve work-life balance and make the workplace environment more conducive
 and attractive (Guest. 2002), companies are often looking for tools that can ease their workload
-management as work-life balance is a cycle (Lupu & Ruiz-Castro, 2021).
+management as work-life balance is a cycle (Lupu & Ruiz-Castro, 2021). 
+
 As a result, your client (your instructors) has decided that a workload management system on the Web
 would be an informative way to have an overview of the company’s manpower strengthen at any time
 and get more informative availabilities of employees and engagement.
