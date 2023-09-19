@@ -6,4 +6,4 @@ Clarification with Client - **Done** \
 Compiling Requirements - **Done** \
 Designing Use Case Diagram - **Done** \
 Use Case Descriptions - `In progress ` \
-Calculating TCF - `In progress ` \
+Calculating TCF - `In progress ` 
