@@ -1,4 +1,6 @@
-<h1>Introduction to SwiftLine</h1>
+# Introduction to SwiftLine
+
+![Software Logo](https://github.com/SaltedEggYok/INF2001_P6-7/blob/main/Untitled.png?raw=true)
 
 Swiftline aims to value-add to the company by optimising employee workload allocation and visibility between the company's managers and coach staff. Its primary goals include effective task allocation, ensuring workload visibility, and employee empowerment through preferred job assignments and sophisticated availability planning.
 
