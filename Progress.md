@@ -3,7 +3,11 @@
 Initial interview with Client - **Done** \
 Formulation of Questionnaire for client - **Done** \
 Clarification with Client - **Done** \
+Project background and scope - **Done** \
+Literature Research **Done** \
+Product Functionality - **Done**
 Compiling Requirements - **Done** \
 Designing Use Case Diagram - **Done** \
-Use Case Descriptions - `In progress ` \
-Calculating TCF - `In progress ` 
+Use Case Descriptions - **Done** \
+Project Estimation - **Done** \
+M1 Software Specification Requirements - **Done** \
