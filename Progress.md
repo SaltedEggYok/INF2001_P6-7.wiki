@@ -10,4 +10,8 @@ Compiling Requirements - **Done** \
 Designing Use Case Diagram - **Done** \
 Use Case Descriptions - **Done** \
 Project Estimation - **Done** \
-M1 Software Specification Requirements - **Done** 
+M1 Software Specification Requirements - **Done** \
+Class Diagram - **Done** \
+Sequence Diagram - **Done** \
+Component Diagram - **Done** \
+M2 Software Design Specification - **Done** 
